@@ -1,0 +1,45 @@
+{
+  "version": "1",
+  "ordenId": "9169",
+  "fecha": "2026-12-04",
+  "slug": "reparacion-dell-p69g-oaxaca",
+  "categoria": "Bisagras y carcasas",
+  "marca": "Dell",
+  "modelo": "P69g",
+  "falla": "bisagras y  actualización",
+  "solucion": "reparacion de bisagras y actualizacion ",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9169/recepcion/1787608844964-17876088118674938812734658071780.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T192519Z&X-Amz-Expires=172800&X-Amz-Signature=223dec03cce9c13b218372994cf9b4fa659cbba375c5ea5e6c989f49897c92d0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell P69g — bisagras y  actualización — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9169/evidencias_general/1787690860858-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T192519Z&X-Amz-Expires=172800&X-Amz-Signature=ef535c1db7129cdaf56cfc2ff7416c0aac042cd757b57c3df403e145482f90ce&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell P69g — bisagras y  actualización — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9169/evidencias_general/1787690870787-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T192519Z&X-Amz-Expires=172800&X-Amz-Signature=a552f32c6d4d22e2c341238ebb744048bfec9153b0bf627e6595c9dbf8824206&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell P69g — bisagras y  actualización — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9169/evidencias_general/1787690888203-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T192519Z&X-Amz-Expires=172800&X-Amz-Signature=e547cd0a7e1846f39272180aaee16af56f2ce217f8a68019449acde25e141d25&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell P69g — bisagras y  actualización — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9169/evidencias_general/1788471076419-30009.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T192519Z&X-Amz-Expires=172800&X-Amz-Signature=2e87fa46f5d19ccebe14f233c600079f06c0f35ea0e857166856c6170bf490c8&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell P69g — bisagras y  actualización — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9169/evidencias_general/1788471075914-30016.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T192519Z&X-Amz-Expires=172800&X-Amz-Signature=8546d7d68d9ec0724c8697144111600f1c9283d824bfd543d6483fd39f6ccc12&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell P69g — bisagras y  actualización — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
