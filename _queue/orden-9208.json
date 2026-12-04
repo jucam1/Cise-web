@@ -1,0 +1,35 @@
+{
+  "version": "1",
+  "ordenId": "9208",
+  "fecha": "2026-12-04",
+  "slug": "reparacion-hp-s-mart-tank-585-oaxaca",
+  "categoria": "Reparación",
+  "marca": "HP",
+  "modelo": "S-Mart Tank 585",
+  "falla": "Imprime torcido / desalineado, Atasco de papel",
+  "solucion": "Limpieza y se retiraron unas cosas atascadas una bolita verde y unas cáscaras de semillas ",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9208/recepcion/1788380419271-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T214442Z&X-Amz-Expires=172800&X-Amz-Signature=163173f93b0d005345f635bd050a061a7c6024c43d8544ba020370c9deb60ccf&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "HP S-Mart Tank 585 — Imprime torcido / desalineado, Atasco de papel — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9208/evidencias_general/1788484806576-1788484796278434884728773533858.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T214442Z&X-Amz-Expires=172800&X-Amz-Signature=00e53dca426d8efb482dd9d47780a260c645615b04efad7869d680187436d031&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "HP S-Mart Tank 585 — Imprime torcido / desalineado, Atasco de papel — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9208/evidencias_general/1788484882829-17884848776617950151616162510448.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T214442Z&X-Amz-Expires=172800&X-Amz-Signature=aea03e8f6773bf8d3ff2437abb51f387055244fb0deffd1808e5faf34f6173a0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "HP S-Mart Tank 585 — Imprime torcido / desalineado, Atasco de papel — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9208/evidencias_general/1788484952468-17884849414838481840628851794029.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T214442Z&X-Amz-Expires=172800&X-Amz-Signature=767dd7b36f406ba9816d7ceaa352c33c11f34164f327990dace5a94126bfe353&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "HP S-Mart Tank 585 — Imprime torcido / desalineado, Atasco de papel — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
