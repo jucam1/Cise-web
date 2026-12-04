@@ -1,0 +1,35 @@
+{
+  "version": "1",
+  "ordenId": "9138",
+  "fecha": "2026-12-04",
+  "slug": "reparacion-asus-a45a-oaxaca",
+  "categoria": "Reparación",
+  "marca": "Asus",
+  "modelo": "A45A",
+  "falla": "Teclado",
+  "solucion": "Se desarma se cotiza Teclado y se cambia",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9138/recepcion/1786660763131-17866607293931656947444646443701.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T192024Z&X-Amz-Expires=172800&X-Amz-Signature=950d7c64c46f299a357fd0fc650812a5c32993a1c84d77e4b52b1eede82d96b5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Asus A45A — Teclado — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9138/evidencias_general/1786832104712-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T192024Z&X-Amz-Expires=172800&X-Amz-Signature=b7d3be615422acab7ae4f6de3ef191eb1f318187efd0168898df7b0b055dd4a9&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Asus A45A — Teclado — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9138/evidencias_general/1788388448869-29825.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T192024Z&X-Amz-Expires=172800&X-Amz-Signature=06a548e0692bec819ab72a9a5b8ada3af29b5167ddcb22d4901a522582a2f100&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Asus A45A — Teclado — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9138/evidencias_general/1788388449022-29844.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T192024Z&X-Amz-Expires=172800&X-Amz-Signature=c1e583c8824d493ba7145f649920d4ba7a67f4ddb3c9af004b649ef236f24c33&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Asus A45A — Teclado — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
