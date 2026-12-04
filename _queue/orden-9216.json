@@ -1,0 +1,30 @@
+{
+  "version": "1",
+  "ordenId": "9216",
+  "fecha": "2026-12-04",
+  "slug": "reparacion-lenovo-ideapad-3-oaxaca",
+  "categoria": "Bisagras y carcasas",
+  "marca": "Lenovo",
+  "modelo": "IdeaPad 3",
+  "falla": "Bisagras rotas",
+  "solucion": "Se reparan las bisagras",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9216/recepcion/1788474918936-img_20260903_163440_3411244711537704495.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T231004Z&X-Amz-Expires=172800&X-Amz-Signature=9ff4743d7576b6012be61fedda1d8a07bfc2230f951c1dfe1f3870d6ad3333b7&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Lenovo IdeaPad 3 — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9216/recepcion/1788474918731-img_20260903_163417_4459959949087093290.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T231004Z&X-Amz-Expires=172800&X-Amz-Signature=73eb717efd39b522ba61340386ece2296fc3cc01d2d0987562814f55d4285cac&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Lenovo IdeaPad 3 — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9216/evidencias_general/1788651587629-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T231004Z&X-Amz-Expires=172800&X-Amz-Signature=4d905f1aa17e52870251e4254cc6bc068b3334b116c3b1ccc0127cb7fd3f1443&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Lenovo IdeaPad 3 — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
