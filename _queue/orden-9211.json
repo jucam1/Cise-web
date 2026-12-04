@@ -1,0 +1,45 @@
+{
+  "version": "1",
+  "ordenId": "9211",
+  "fecha": "2026-12-04",
+  "slug": "reparacion-epson-l120-oaxaca",
+  "categoria": "Reparación",
+  "marca": "Epson",
+  "modelo": "L120",
+  "falla": "Error al imprimir error de almohadillas",
+  "solucion": "Limpieza reseteo de contador de almohadillas Purgado de mangueras y válvulas y cabezales ",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9211/recepcion/1788389862768-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T185145Z&X-Amz-Expires=172800&X-Amz-Signature=05eb46760f5313d88e169f069010252b986b9375eab1ed2024ce7e4ee0e90591&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L120 — Error al imprimir error de almohadillas — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9211/evidencias_general/1788491796153-17884917830257523169066705026940.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T185145Z&X-Amz-Expires=172800&X-Amz-Signature=be00478691a992cb199323051071c9dac88d191a1dc3db5e99703ebc2632045a&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L120 — Error al imprimir error de almohadillas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9211/evidencias_general/1788492027707-17884920148733505318234348661768.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T185145Z&X-Amz-Expires=172800&X-Amz-Signature=ccf5c5e863f0ba55f1a4286c7ffc0fb00d8879c75aad7c2c95ef986d5d975db5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L120 — Error al imprimir error de almohadillas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9211/evidencias_general/1788565859435-17885658538404383446395696613486.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T185145Z&X-Amz-Expires=172800&X-Amz-Signature=a9e66fc1cc11b368d86fc4ad5eab41607efacc567c68b0df29e2133a61adac5a&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L120 — Error al imprimir error de almohadillas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9211/refacciones/1788492356161-1788492349396805055531993851250.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T185145Z&X-Amz-Expires=172800&X-Amz-Signature=d3cf4e44cc67b33c1738b738cb68cf09c9b53e67ea8e4986f6900c946d661ce1&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L120 — Error al imprimir error de almohadillas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9211/refacciones/1788564753429-17885647478222325274415271978748.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T185145Z&X-Amz-Expires=172800&X-Amz-Signature=3de088286885db3cfe26e45698783df94a13ae08ae32e539778aa7ecd3bc2895&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L120 — Error al imprimir error de almohadillas — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
