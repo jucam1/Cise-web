@@ -1,0 +1,40 @@
+{
+  "version": "1",
+  "ordenId": "9210",
+  "fecha": "2026-12-04",
+  "slug": "reparacion-epson-l380-oaxaca",
+  "categoria": "Reparación",
+  "marca": "Epson",
+  "modelo": "L380",
+  "falla": "No imprime, Impresión borrosa o con líneas, Solo imprime a medias",
+  "solucion": "Limpieza reseteo de contador de almohadillas purgado de mangueras y válvulas y cabezales cambio de almohadas ",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9210/recepcion/1788389587913-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T191454Z&X-Amz-Expires=172800&X-Amz-Signature=0360bfbb3b08639ccc14dc8bf0d9c1caaaada62f2772b50d60934910095d30eb&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L380 — No imprime, Impresión borrosa o con líneas, Solo imprime a medias — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9210/evidencias_general/1788488477236-17884884709287293575852291106014.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T191454Z&X-Amz-Expires=172800&X-Amz-Signature=7fc7ad4e93800c050c3bacf81b4e2e88632ca4aeb4f9c052e2290f42114e62f4&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L380 — No imprime, Impresión borrosa o con líneas, Solo imprime a medias — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9210/evidencias_general/1788488765422-17884887592517061511926404556708.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T191454Z&X-Amz-Expires=172800&X-Amz-Signature=dd6fd0c9092a59f0630f8bd0eb30b80e7f1c7195a36dfd97fd74e5d0a0ca96c3&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L380 — No imprime, Impresión borrosa o con líneas, Solo imprime a medias — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9210/evidencias_general/1788488846877-17884888399748882585011907508609.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T191454Z&X-Amz-Expires=172800&X-Amz-Signature=9aa840a26f5e756afa20590b926f7658e769fff5fa74deaa381d3a37203ba5ab&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L380 — No imprime, Impresión borrosa o con líneas, Solo imprime a medias — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9210/refacciones/1788490752401-17884907350006909005047472401632.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T191454Z&X-Amz-Expires=172800&X-Amz-Signature=187bc7a9dcfaaa2dfd52eba42324734117a85affe46a3b542c9178b193963511&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L380 — No imprime, Impresión borrosa o con líneas, Solo imprime a medias — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
