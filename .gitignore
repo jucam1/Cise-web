@@ -6,3 +6,7 @@ ciseflow/
 
 # No versionar JSONs procesados de la cola (solo la carpeta)
 # Los JSONs los pone CISEFLOW y Code los borra al procesar
+
+# Videos originales (pesados): solo se versiona videos/web/
+/videos/*.mp4
+/videos/_opt/
