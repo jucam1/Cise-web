@@ -1,0 +1,40 @@
+{
+  "version": "1",
+  "ordenId": "9178",
+  "fecha": "2026-12-14",
+  "slug": "reparacion-asus-fa507-oaxaca",
+  "categoria": "Bisagras y carcasas",
+  "marca": "Asus",
+  "modelo": "Fa507",
+  "falla": "Bisagras rotas",
+  "solucion": "Se reparan bisagras ",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9178/recepcion/1787769370919-17877693318558449424111977339208.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T214957Z&X-Amz-Expires=172800&X-Amz-Signature=38fc1b99b8ecfbfc561290e6170839db64cc73acb3d8f2a56e8863e901aed906&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Asus Fa507 — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9178/evidencias_general/1788024740890-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T214957Z&X-Amz-Expires=172800&X-Amz-Signature=6c51122a1ff12c387eedf4e00016fd794b36a6c951080c69953914220269721d&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Asus Fa507 — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9178/evidencias_general/1788024749478-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T214957Z&X-Amz-Expires=172800&X-Amz-Signature=645228367cdb900ad63d417072b7061b5566965968af5bea65cc35b25682dcdc&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Asus Fa507 — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9178/evidencias_general/1788024762876-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T214957Z&X-Amz-Expires=172800&X-Amz-Signature=bf1869fcfe0421041f846b58b1875dfd88c9af08b4ba3bd6136619dba9d366b8&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Asus Fa507 — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9178/evidencias_general/1788887214633-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T214957Z&X-Amz-Expires=172800&X-Amz-Signature=3ce63fc7f2a3438ef6d6662d41b8985ebb56efc68d4b7d0e6225b03689a2da38&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Asus Fa507 — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
