@@ -1,0 +1,55 @@
+{
+  "version": "1",
+  "ordenId": "9188",
+  "fecha": "2026-12-17",
+  "slug": "reparacion-canon-g4110-oaxaca",
+  "categoria": "Reparación",
+  "marca": "Canon",
+  "modelo": "G4110",
+  "falla": "No imprime, Impresión borrosa o con líneas",
+  "solucion": "Limpieza y cambio de piezas gomas y almohadillas ",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9188/recepcion/1787877514349-17878774831722005271718188069951.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T004713Z&X-Amz-Expires=172800&X-Amz-Signature=97ac1d0eb2e5ff0884fc2eb8e105bbe0791e67afe77cfc13cf959d0455788a55&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Canon G4110 — No imprime, Impresión borrosa o con líneas — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9188/evidencias_general/1789007023669-1000205530.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T004713Z&X-Amz-Expires=172800&X-Amz-Signature=224c23003af1d3b5b6bb6f416e2925ce869b3b5a5d9127e1b8e006f13f032063&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Canon G4110 — No imprime, Impresión borrosa o con líneas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9188/evidencias_general/1788224390166-17882243830188636548414511008437.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T004713Z&X-Amz-Expires=172800&X-Amz-Signature=586e0dbf67c1ea27fb5fa8151d88f2cd5660cb9783f336de62a0c6351db5f5b8&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Canon G4110 — No imprime, Impresión borrosa o con líneas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9188/evidencias_general/1789007024044-1000205517.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T004713Z&X-Amz-Expires=172800&X-Amz-Signature=9b59e7ce9ff2c91a64c476b067746e9eb40bbd5c8a7fa42f7ee1aef40c0775cd&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Canon G4110 — No imprime, Impresión borrosa o con líneas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9188/refacciones/1788997538646-17889975284583820979480648965027.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T004713Z&X-Amz-Expires=172800&X-Amz-Signature=9701d399675465725917194b0e5b2038af005adf4462ddba185cafc9ad6fdb19&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Canon G4110 — No imprime, Impresión borrosa o con líneas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9188/refacciones/1789000249057-17890002374475338191992244436060.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T004713Z&X-Amz-Expires=172800&X-Amz-Signature=01a99d093361cac78e71951ec50848df8d3c877b9edeeca93ce03aab96d31225&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Canon G4110 — No imprime, Impresión borrosa o con líneas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9188/refacciones/1789007044715-1000205514.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T004713Z&X-Amz-Expires=172800&X-Amz-Signature=9a5e67f8ac6ecab383b2102bf6af1a99864d6f5aad3a66b3c97da4ba1d6e660f&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Canon G4110 — No imprime, Impresión borrosa o con líneas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9188/evidencias_general/1789006982300-17890069699443531602342897598355.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T004713Z&X-Amz-Expires=172800&X-Amz-Signature=ff7e70a2226d80445fbde50e8777ddcb61531794428e937970336352ab3fc2a0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Canon G4110 — No imprime, Impresión borrosa o con líneas — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
