@@ -1,0 +1,45 @@
+{
+  "version": "1",
+  "ordenId": "9217",
+  "fecha": "2026-12-17",
+  "slug": "reparacion-epson-l3250-oaxaca",
+  "categoria": "Reparación",
+  "marca": "Epson",
+  "modelo": "L3250",
+  "falla": "No imprime. Parpadean los focos no imprime",
+  "solucion": "Limpieza y purgado de válvulas y cabezales cambio de base de la bomba también se ajustaron unos engranes del censor encoder",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9217/recepcion/1788475180939-img_20260903_163858_2577542195422152235.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T005054Z&X-Amz-Expires=172800&X-Amz-Signature=abeedd46d27e2b8b3f82549249a6937d217aed1b7aa3c97685b68d6ec423bc75&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L3250 — No imprime. Parpadean los focos no imprime — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9217/evidencias_general/1788916998786-1788916992238252894793390155138.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T005054Z&X-Amz-Expires=172800&X-Amz-Signature=05e9351cb503cad686221497f8de573217661936a74577ebfca48079768365d3&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L3250 — No imprime. Parpadean los focos no imprime — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9217/evidencias_general/1788917151951-17889171460805480715226491227384.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T005054Z&X-Amz-Expires=172800&X-Amz-Signature=a0d5dbd82b44215b155ce381ba0aeb860390104dd58a53fd6dbce94582dc9011&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L3250 — No imprime. Parpadean los focos no imprime — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9217/evidencias_general/1788922149280-1788922137713838283704037030442.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T005054Z&X-Amz-Expires=172800&X-Amz-Signature=e7aa77e1ddae98491777037252714f8436176806c5c6c6a6293dac5f610b9d5c&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L3250 — No imprime. Parpadean los focos no imprime — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9217/refacciones/1788917385826-17889173790871826256764630535886.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T005054Z&X-Amz-Expires=172800&X-Amz-Signature=80ae727f65818a441705b33e6474ae8c2eda4d4f036e1f6ebdfcfd745dcab8d0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L3250 — No imprime. Parpadean los focos no imprime — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9217/refacciones/1788918006532-17889179913814145670148064094574.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T005054Z&X-Amz-Expires=172800&X-Amz-Signature=b851559cdf32415048dca0e6ead162f9718bc3644a4640e1fdcfd95245642832&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L3250 — No imprime. Parpadean los focos no imprime — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
