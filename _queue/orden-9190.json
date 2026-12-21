@@ -1,0 +1,35 @@
+{
+  "version": "1",
+  "ordenId": "9190",
+  "fecha": "2026-12-21",
+  "slug": "reparacion-dell-e6440-oaxaca",
+  "categoria": "Actualización SSD",
+  "marca": "Dell",
+  "modelo": "E6440",
+  "falla": "Formateo / reinstalación, No arranca Windows",
+  "solucion": "Se instalo disco de 240gb ssd, formateo y oficce",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9190/recepcion/1787937123163-17879370491101406449111819952356.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T233021Z&X-Amz-Expires=172800&X-Amz-Signature=27d31fceac50beb8c64730fb33a586d5422b380ff074ca8c0a6d749400e6236c&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell E6440 — Formateo / reinstalación, No arranca Windows — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9190/evidencias_general/1788395407778-29857.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T233021Z&X-Amz-Expires=172800&X-Amz-Signature=ccb944c9a56358c2588fec9343f8a85e0ee3f4d020e49b7e6b4d3b943b544e4e&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell E6440 — Formateo / reinstalación, No arranca Windows — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9190/evidencias_general/1788808657651-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T233021Z&X-Amz-Expires=172800&X-Amz-Signature=281824e4a86111679c0219f2d09885bbd56e9fcdb1f8a292a423d3400fdec15b&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell E6440 — Formateo / reinstalación, No arranca Windows — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9190/evidencias_general/1788808502687-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T233021Z&X-Amz-Expires=172800&X-Amz-Signature=1114948a6858158e1f6b740628067154f17fdd81968b8001fa968de8e0f9c055&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell E6440 — Formateo / reinstalación, No arranca Windows — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
