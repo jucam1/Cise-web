@@ -1,0 +1,45 @@
+{
+  "version": "1",
+  "ordenId": "9167",
+  "fecha": "2026-12-21",
+  "slug": "reparacion-hp-315-oaxaca",
+  "categoria": "Reparación",
+  "marca": "HP",
+  "modelo": "315",
+  "falla": "No jala bien y no imprime bien",
+  "solucion": "Limpieza y cambio de piezas cabezal gomas y cable de panel",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9167/recepcion/1787607708234-17876076537814289041786556777909.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T233238Z&X-Amz-Expires=172800&X-Amz-Signature=c6e17afe7a65362a24edf251be11ecda1c31da19a95c1d7fc5f0a84da65f0070&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "HP 315 — No jala bien y no imprime bien — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9167/refacciones/1787707889965-17877078827298334058747698554582.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T233238Z&X-Amz-Expires=172800&X-Amz-Signature=c37e7dc221cab1cdaf53a292a0d47b2b0417edde8de46957a3423f31a6d14868&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "HP 315 — No jala bien y no imprime bien — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9167/refacciones/1787707899835-17877078897431988748351578793094.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T233238Z&X-Amz-Expires=172800&X-Amz-Signature=e49abfd77988216cb0e2587efeed909b25d6bcc066a7ae0415d868dfe50bde7b&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "HP 315 — No jala bien y no imprime bien — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9167/evidencias_general/1787708350557-1787708343327655381116755391376.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T233238Z&X-Amz-Expires=172800&X-Amz-Signature=c0de77ed49c93f2cc2eabc79860239de420d989df3e42b755c21f10628de009a&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "HP 315 — No jala bien y no imprime bien — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9167/evidencias_general/1789082544870-17890825336962842590839198207160.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T233238Z&X-Amz-Expires=172800&X-Amz-Signature=7ed155c6c53052feb89a7005c0d102648368a0908784f528245cd3a12b233de5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "HP 315 — No jala bien y no imprime bien — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9167/evidencias_general/1789088751372-17890887399828726111432741538401.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T233238Z&X-Amz-Expires=172800&X-Amz-Signature=3a417a2a2aa8033bb20baf66d5aa23d46dfeb4748989f1f32cd34cf6f44ec928&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "HP 315 — No jala bien y no imprime bien — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
