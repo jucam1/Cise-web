@@ -1,0 +1,40 @@
+{
+  "version": "1",
+  "ordenId": "9136",
+  "fecha": "2026-12-21",
+  "slug": "reparacion-epson-l3110-oaxaca",
+  "categoria": "Reparación",
+  "marca": "Epson",
+  "modelo": "L3110",
+  "falla": "Se atora",
+  "solucion": "Limpieza reseteo y cambio de Almohadillastambien se cambiaron las gomas ",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9136/recepcion/1786640938461-17866409125688992467860943729349.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T232826Z&X-Amz-Expires=172800&X-Amz-Signature=f275b53a32bab2011276245a8823dbea82508f42d9fb5722dd1d8ba4f54b260a&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L3110 — Se atora — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9136/evidencias_general/1786752126019-17867521184877007749649312349163.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T232826Z&X-Amz-Expires=172800&X-Amz-Signature=01d477ce34bec82ce860935e09cc6d2c72cf9ed8b5d1fe7a52aaee908f1656fc&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L3110 — Se atora — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9136/evidencias_general/1786752590265-17867525831165156409798627700566.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T232826Z&X-Amz-Expires=172800&X-Amz-Signature=e63fc3addde01ae67481ef94fbe9b95df612e6221b34e52565e3cbc2d809b970&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L3110 — Se atora — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9136/refacciones/1786752892884-17867528866372839737429776566771.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T232826Z&X-Amz-Expires=172800&X-Amz-Signature=eabb1d79fc385c855057803092bfec083aacea2766214396d95de23f63244c55&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L3110 — Se atora — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9136/refacciones/1786755341958-17867553328632204541528937364423.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T232826Z&X-Amz-Expires=172800&X-Amz-Signature=68dfaa285178b742239075c3b104ae7ce6e76b31545fafcc0384ce58475a1800&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Epson L3110 — Se atora — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
