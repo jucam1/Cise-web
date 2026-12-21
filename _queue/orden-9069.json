@@ -1,0 +1,45 @@
+{
+  "version": "1",
+  "ordenId": "9069",
+  "fecha": "2026-12-21",
+  "slug": "reparacion-lenovo-i3-oaxaca",
+  "categoria": "Reparación",
+  "marca": "Lenovo",
+  "modelo": "I3",
+  "falla": "No carga bateria",
+  "solucion": "Se baja biardivies y una resistencia estaba haciendo mal Contacto se reemplaza Se remmplaza resistencias de circuito de carga ",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9069/recepcion/1785270392321-17852703352283465637738841128690.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T232056Z&X-Amz-Expires=172800&X-Amz-Signature=65540ca0828ec4a4d54dfafdee1b3c5a728a51c9136065d5a8234fc80ba69663&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Lenovo I3 — No carga bateria — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9069/evidencias_general/1785281631012-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T232056Z&X-Amz-Expires=172800&X-Amz-Signature=257fa3cbd7939143ee4231d0ebd09f8b762ae46bf48c40c61542c61dcaf29123&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Lenovo I3 — No carga bateria — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9069/evidencias_general/1785281637688-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T232056Z&X-Amz-Expires=172800&X-Amz-Signature=aa057005489216e37e10d3690b981b5f0289c05514bc37452f9598828b6aca14&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Lenovo I3 — No carga bateria — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9069/evidencias_general/1789000357522-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T232056Z&X-Amz-Expires=172800&X-Amz-Signature=e35654b01c1509e35e80cbe9a2c200355840377ef94f30414d062e675aab6abd&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Lenovo I3 — No carga bateria — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9069/evidencias_general/1789000372293-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T232056Z&X-Amz-Expires=172800&X-Amz-Signature=b690fbf6ddd8ddaa80affe671a31a8b20cb454e2ca783db344665074ec9107bb&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Lenovo I3 — No carga bateria — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9069/evidencias_general/1789066880544-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T232056Z&X-Amz-Expires=172800&X-Amz-Signature=05b46f952993830d39ad85bcca6a99790241696c25255ec821e4169641d932f4&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Lenovo I3 — No carga bateria — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
