@@ -1,0 +1,35 @@
+{
+  "version": "1",
+  "ordenId": "9224",
+  "fecha": "2026-12-21",
+  "slug": "reparacion-asus-vivo-book-oaxaca",
+  "categoria": "Reparación",
+  "marca": "Asus",
+  "modelo": "Vivo book",
+  "falla": "Pantalla rota o dañada, No enciende / no prende. El ciente deja su pantalla y El equipo no enciende al momento de recibirla",
+  "solucion": "Se cambian braquets, se reemplaza pantalla se corrige Bios, el equipo venia bloqueado",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9224/recepcion/1788623539575-img_20260905_094928_5753355713052516075.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T225015Z&X-Amz-Expires=172800&X-Amz-Signature=4ee946ca674fd39a24b5784ecde64ae07884d39e01e6f91196944812b952e10c&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Asus Vivo book — Pantalla rota o dañada, No enciende / no prende. El ciente deja su pantalla y El equipo no enciende al momento de recibirla — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9224/recepcion/1788623539723-img_20260905_095057_5766650188944939550.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T225015Z&X-Amz-Expires=172800&X-Amz-Signature=34bf8cc454cac1a2555bb57798667e553419ca2998fb2655555a5dc1fea0e1ec&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Asus Vivo book — Pantalla rota o dañada, No enciende / no prende. El ciente deja su pantalla y El equipo no enciende al momento de recibirla — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9224/evidencias_general/1788969517917-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T225015Z&X-Amz-Expires=172800&X-Amz-Signature=82be7679df7a929d1b11730209bacd1aac96f53c4b5cb90b658726f65f88a8c6&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Asus Vivo book — Pantalla rota o dañada, No enciende / no prende. El ciente deja su pantalla y El equipo no enciende al momento de recibirla — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9224/evidencias_general/1789055517466-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T225015Z&X-Amz-Expires=172800&X-Amz-Signature=96ee2a2a1fc8c9dd7c4d81e4d5bee6dce741f6a08e82c69d023a64a90c45f9c3&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Asus Vivo book — Pantalla rota o dañada, No enciende / no prende. El ciente deja su pantalla y El equipo no enciende al momento de recibirla — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
