@@ -1,0 +1,45 @@
+{
+  "version": "1",
+  "ordenId": "9193",
+  "fecha": "2026-12-23",
+  "slug": "reparacion-dell-p49g-oaxaca",
+  "categoria": "Bisagras y carcasas",
+  "marca": "Dell",
+  "modelo": "P49g",
+  "falla": "Bisagras rotas",
+  "solucion": "Bisagras nivel 2 reconstrucción área de enecendido ",
+  "precio": null,
+  "garantia": "35 días en mano de obra",
+  "fotos": [
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9193/recepcion/1787948829830-17879488011164498034187665348613.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T182318Z&X-Amz-Expires=172800&X-Amz-Signature=8edb8366014c7f68be2507d5e6f849e9412b9cbc9956dc994b5cd59ebc4322bc&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell P49g — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": true
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9193/evidencias_general/1788209733653-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T182318Z&X-Amz-Expires=172800&X-Amz-Signature=9e52d0c03d9b35eb68e73bfb6b634d2deb64a9320ca03a16fb71ef901cad2104&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell P49g — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9193/evidencias_general/1788209755004-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T182318Z&X-Amz-Expires=172800&X-Amz-Signature=0d576ee38cc1f2634b28d4c28851cf51ec0785a9c9e6f48af6924582a39a7105&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell P49g — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9193/evidencias_general/1788807979294-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T182318Z&X-Amz-Expires=172800&X-Amz-Signature=44049c699b05dc71105c8b88fc10e9bb841ba41e600c45d0fc80a1caadae2ce2&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell P49g — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9193/evidencias_general/1788808034498-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T182318Z&X-Amz-Expires=172800&X-Amz-Signature=dedcb6ab54a23361787bd0ecd56bad05cc014c8faaf10e586b6b14435b93603a&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell P49g — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": false
+    },
+    {
+      "url": "https://ciseflow-evidencias.sfo3.digitaloceanspaces.com/ordenes/9193/evidencias_general/1789153893292-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00NTEX8KWL26GHUZ84%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T182318Z&X-Amz-Expires=172800&X-Amz-Signature=91532a9d8086a7ec42c450277f5383e9ae8d068cef3b3c8b14613027f4b16d03&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+      "alt": "Dell P49g — Bisagras rotas — Ciselaptop Oaxaca",
+      "esHero": false
+    }
+  ]
+}
